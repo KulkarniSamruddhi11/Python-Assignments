@@ -1,0 +1,55 @@
+Q.3:
+The id() function returns the unique identity of the object.
+It gives us the memory address of the variable.
+Yes, the value that is memory address returned by id() for 2 variables
+is the same if both of them refer to the same object.
+
+Q.4:
+a. The purpose of getsizeof() function is to get the memory size of the variable.
+The size is given in bytes.
+e.g: 
+import sys
+a = "Fountain"
+print(sys.getsizeof(a))
+The size for variable a is 49 bytes.
+
+b. The memory size is different for different data types because each of them store different types of values.
+The memory is assigned as per the size and structure of the data type.
+Python adjusts the memory size for the data type according to its requirement due to dynamic typing property.
+
+Q.5:
+The output for 
+a=10
+b=10
+print(id(a)==id(b))
+is: True
+explanation: here, both the variables store same value i.e 10 thus python reuses the object for both variables.
+Python assigns the same memory address for both the variables.
+So when we ask id(a)==id(b).... it returns true since the memory address for both is the same and the condition is true.
+
+Q.7:
+The input() function always returns string because its default is set to string value.
+If we want to accept the input in any other type, we can write the data type we need the function
+to accept the input as, before input()
+e.g:
+num = int(input("enter a number: "))
+
+Here int() converts the string returned by input() into integer data type.
+
+Q.8:
+The output for:
+x = input("Enter a number:")
+print(type(x))
+is <class 'str'>
+type() returns the data type of x
+Since the input() function by default accepts the input by the user in string format.
+Even though the text inside says 'Enter a number', the number entered by the 
+user will be taken as string and not integer or float.
+
+Q.10:
+For print("10"+"20"), the output will be 1020 and for print(10+20) the output will be 30.
+This happened because for the first example, the values were written in "" 
+(double quotes) i.e string format and adding 2 strings returns a concatenated version 
+of them that is 2 joined strings, 1020 in this case.
+In the second case, it was simple addition as the values were written in 
+integer format, returning 30 as output.
